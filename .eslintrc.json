@@ -1,0 +1,12 @@
+{
+  "extends": "airbnb-base",
+  "env": {
+    "jest": true,
+    "browser": true
+  },
+  "rules": {
+    "import/prefer-default-export": "off",
+    "linebreak-style": "off",
+    "import/extensions": "off"
+  }
+}
